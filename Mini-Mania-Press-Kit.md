@@ -16,11 +16,10 @@ The player takes the role of a young boy, whose grandfather has shrunk him down 
 
 <img width="507" alt="Press kit 4" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/32c33f56-b91c-4635-a23f-0966c1fa6da5">
 
-![Press kit 5](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/6480f1f2-8ba4-47fc-81b8-87e2eff20ec5)
+<img width="634" alt="Press kit 8" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/a31112a8-7b5b-49a2-bed1-cded64154cc6">
 
-![Press kit 6](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/47bddcaf-8b47-4895-be52-46081cc53c5d)
+<img width="583" alt="Press kit 9" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/76486284-36c4-4885-a3a0-6bc190bb46ce">
 
-![Press kit 7](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/5481d6c3-59f4-42b9-83bb-717ba944fb26)
 
 **Logos and Icons**
 
