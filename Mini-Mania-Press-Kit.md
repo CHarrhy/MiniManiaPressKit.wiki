@@ -8,6 +8,10 @@ The player takes the role of a young boy, whose grandfather has shrunk him down 
 
 **Media**
 
+![MiniMania PS5 Boxart png](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/70c944f5-973f-4179-8c2a-cf2517c50f42)
+
+![MiniMania XBOX Boxart png](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/3aeccb48-2492-42b2-9f5a-787eb1ef74e9)
+
 <img width="439" alt="Press kit 1" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/b9542c2d-2fc2-49be-89e4-84b5162677bf">
 
 <img width="577" alt="Press kit 2" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/aec790fb-5df2-4b13-8e0e-bbc9b70c062d">
