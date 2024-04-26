@@ -25,7 +25,7 @@ The player takes the role of a young boy, whose grandfather has shrunk him down 
 
 **Logos and Icons**
 
-![Pixel Playground Logo (1)](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/db2a3778-f6aa-44df-acf5-b3c08d454165)
+![New Pixel Playground Logo](https://github.com/CHarrhy/MiniManiaPressKit/assets/92159221/f6b6af8e-6b59-4cd6-9041-a76c9fdebd80)
 
 **Factsheet**
 
