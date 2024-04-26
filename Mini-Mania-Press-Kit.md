@@ -20,6 +20,8 @@ The player takes the role of a young boy, whose grandfather has shrunk him down 
 
 <img width="583" alt="Press kit 9" src="https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/76486284-36c4-4885-a3a0-6bc190bb46ce">
 
+![Press kit 10](https://github.com/CHarrhy/MiniManiaPressKit/assets/92591385/31e3f3bf-9cba-4529-887d-523ce04054a5)
+
 
 **Logos and Icons**
 
