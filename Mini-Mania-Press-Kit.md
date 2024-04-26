@@ -4,7 +4,7 @@ Mini mania is a first-person puzzle game in which the player must solve puzzles 
 
 **Description**
 
-The player takes the role of a young boy, whose grandfather has shrunk down to use a ‘lab rat’ in his size changing experiments. With the crazy genius grandpa constantly watching, the boy must complete all the puzzles in front of him if he is to ever to return to full size – and normal life! Each level the player is presented with new obstacles that they must overcome using their puzzle solving skills, and their trusty shrink gun.
+The player takes the role of a young boy, whose grandfather has shrunk him down to use as a ‘lab rat’ in his size changing experiments. With the crazy genius grandpa constantly watching, the boy must complete all the puzzles in front of him if he is to ever to return to full size – and normal life! Each level the player is presented with new obstacles that they must overcome using their puzzle solving skills, and their trusty shrink gun.
 
 **Media**
 
