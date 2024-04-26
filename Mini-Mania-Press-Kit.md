@@ -1,6 +1,6 @@
 **Pitch**
 
-Mini mania is a first-person puzzle game in which the player must solve puzzles using their shrink/grow gun to the change of things, including themselves! Shrink objects, avoid lasers, and dodge turrets to escape.
+Mini mania is a first-person puzzle game in which the player must solve puzzles using their shrink/grow gun to change the size of things, including themselves! Shrink objects, avoid lasers, and dodge turrets to escape.
 
 **Description**
 
